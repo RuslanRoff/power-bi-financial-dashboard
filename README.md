@@ -1,17 +1,21 @@
+<div align="center">
+
+<sub>BUSINESS INTELLIGENCE · 02 · RUSLAN RAZUDALOV</sub>
+
 # Power BI Financial Dashboard
 
 Интерактивный финансовый дашборд для анализа выручки, структуры прибыли и финансовых показателей бизнеса.
-## Визуализация дашборда
 
-### Страница 1
+![Power BI](https://img.shields.io/badge/Power%20BI-B8860B?style=flat-square) ![Power Query](https://img.shields.io/badge/Power%20Query-397B55?style=flat-square) ![DAX](https://img.shields.io/badge/DAX-596579?style=flat-square)
 
-![Financial Dashboard](./BI.jpg)
+**5 источников · 24 месяца · −6,25% выручки**
 
-### Страница 2
+**[Открыть файл Power BI](./BI%20КЕЙС%204.pbix)** · [Все проекты](https://github.com/RuslanRoff)
 
-![Financial Dashboard](./BI%202.jpg)
+</div>
 
-**[Скачать исходный файл Power BI](./BI%20КЕЙС%204.pbix)**
+---
+
 ## О проекте
 
 Самостоятельный аналитический pet-проект, направленный на консолидацию финансовых данных, визуализацию ключевых показателей и выявление отклонений в динамике выручки.
@@ -71,8 +75,26 @@
 - Визуализация данных
 - Анализ финансовых отклонений
 
+## Визуализация дашборда
+
+### Страница 1
+
+![Financial Dashboard](./BI.jpg)
+
+### Страница 2
+
+![Financial Dashboard](./BI%202.jpg)
+
+---
+
 ## Автор
 
-Руслан Разудалов — Data Analyst.
+**Руслан Разудалов · Data Analyst**
 
-Telegram: https://t.me/Feriet33
+[GitHub](https://github.com/RuslanRoff) · [Telegram](https://t.me/Feriet33)
+
+### Другие проекты
+
+- [GameDev Product Analytics](https://github.com/RuslanRoff/gamedev-product-analytics)
+- [E-commerce Unit Economics](https://github.com/RuslanRoff/ecommerce-unit-economics)
+- [SQL Sales Analytics](https://github.com/RuslanRoff/sql-data-analytics)
