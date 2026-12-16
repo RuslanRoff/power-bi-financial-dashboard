@@ -1,5 +1,7 @@
 ![Financial Dashboard — portfolio cover](./assets/cover.svg)
 
+[English version](./README.en.md)
+
 <div align="center">
 
 <sub>BUSINESS INTELLIGENCE · 02 · RUSLAN RAZUDALOV</sub>
